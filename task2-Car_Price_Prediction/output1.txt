@@ -1,0 +1,50 @@
+First 5 Rows:
+           Region         Date  ...  Estimated Labour Participation Rate (%)   Area
+0  Andhra Pradesh   31-05-2019  ...                                    43.24  Rural
+1  Andhra Pradesh   30-06-2019  ...                                    42.05  Rural
+2  Andhra Pradesh   31-07-2019  ...                                    43.50  Rural
+3  Andhra Pradesh   31-08-2019  ...                                    43.97  Rural
+4  Andhra Pradesh   30-09-2019  ...                                    44.68  Rural
+
+[5 rows x 7 columns]
+
+Shape of Dataset:
+(768, 7)
+
+Column Names:
+Index(['Region', ' Date', ' Frequency', ' Estimated Unemployment Rate (%)',
+       ' Estimated Employed', ' Estimated Labour Participation Rate (%)',
+       'Area'],
+      dtype='str')
+
+Average Unemployment Rate by Region:
+Region
+Andhra Pradesh       7.477143
+Assam                6.428077
+Bihar               18.918214
+Chandigarh          15.991667
+Chhattisgarh         9.240357
+Delhi               16.495357
+Goa                  9.274167
+Gujarat              6.663929
+Haryana             26.283214
+Himachal Pradesh    18.540357
+Jammu & Kashmir     16.188571
+Jharkhand           20.585000
+Karnataka            6.676071
+Kerala              10.123929
+Madhya Pradesh       7.406429
+Maharashtra          7.557500
+Meghalaya            4.798889
+Odisha               5.657857
+Puducherry          10.215000
+Punjab              12.031071
+Rajasthan           14.058214
+Sikkim               7.249412
+Tamil Nadu           9.284286
+Telangana            7.737857
+Tripura             28.350357
+Uttar Pradesh       12.551429
+Uttarakhand          6.582963
+West Bengal          8.124643
+Name:  Estimated Unemployment Rate (%), dtype: float64
